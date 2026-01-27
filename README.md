@@ -33,10 +33,26 @@
 npm install
 ```
 
-### 2단계: 백엔드(GAS) 설정
-- `gas/Code.js`를 구글 앱스 스크립트에 배포하고, 생성된 웹 앱 URL을 `src/services/api.js`의 `API_URL`에 설정합니다.
+### 2단계: 환경 변수(.env) 설정
+프로젝트 루트 디렉토리에 `.env` 파일을 생성하고 아래 내용을 입력합니다 (또는 `.env.example`을 복사하여 수정하세요).
 
-### 3단계: 실행
+```env
+# 1. 구글 앱스 스크립트 웹 앱 URL (배포 후 생성된 URL)
+VITE_API_URL=https://script.google.com/macros/s/.../exec
+
+# 2. 통합 구글 시트 ID
+# (구글 시트 URL의 /d/ 와 /edit 사이의 문자열)
+VITE_SHEET_ID=1Rjxf6jR_Dkp101iEeZ8xlYe_...
+```
+
+### 3단계: 백엔드(GAS) 설정
+1. 구글 시트의 **[확장 프로그램] -> [Apps Script]** 로 이동합니다.
+2. `gas/Code.js`의 내용을 복사하여 붙여넣습니다.
+3. 상단의 **[배포] -> [새 배포]** 를 선택합니다.
+4. 종류를 '웹 앱'으로 선택하고, 액세스 권한을 **'모든 사람(Anyone)'** 으로 설정하여 배포합니다.
+5. 배포된 **웹 앱 URL**을 위 2단계의 `VITE_API_URL`에 저장합니다.
+
+### 4단계: 로컬 실행
 ```bash
 npm run dev
 ```
