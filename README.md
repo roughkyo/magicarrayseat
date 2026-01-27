@@ -77,6 +77,6 @@ npm run dev
 - `#06` [프론트엔드 기반 정렬 기능 추가](./interim_reports/06_spreadsheet_frontend_sort.md)
 
 ---
-**Designed with Modern Aesthetics & Scientific Rigor**  
+**made by yangphago**  
 © 2026 ClassSeat Pro Dev Team.
 Github: [magicarrayseat](https://github.com/roughkyo/magicarrayseat)
