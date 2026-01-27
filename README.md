@@ -41,12 +41,26 @@ npm install
 npm run dev
 ```
 
-## 🚩 프로젝트 브레이크 포인트 (Reports)
-상세한 개발 이력과 최종 구현 내용은 `interim_reports/` 폴더의 보고서들을 참조해 주세요.
-- `#01`: 기초 기능 완성
-- `#02`: 고급 옵션 및 최적화
-- `#03`: 최종 시스템 완성 (Final)
+## 📁 프로젝트 구조
+- `src/`: React 프론트엔드 소스 코드
+- `gas/`: Google Apps Script 백엔드 코드
+- `interim_reports/`: 프로젝트 단계별 진행 상황 및 기술 문서
+- `scripts/`: 보조 정합성 및 데이터 처리 스크립트
+- `primary_data/`: 원본 데이터 보관 ( immutable )
+- `secondary_data/`: 가공 및 유도 데이터셋
+- `intermediate_results/`: 분석 중간 결과물
+- `visualizations/`: 데이터 시각화 결과물
+
+## 🚩 프로젝트 진행 보고서 (Interim Reports)
+상세한 개발 이력과 구현 내용은 아래 보고서들을 참조해 주세요.
+- `#01` [기초 기능 완성](./interim_reports/01_initial_feature_completion.md)
+- `#02` [고급 옵션 및 최적화](./interim_reports/02_advanced_features_and_optimization.md)
+- `#03` [최종 시스템 완성](./interim_reports/03_final_system_completion.md)
+- `#04` [1단계 마일스톤 달성](./interim_reports/04_first_stage_milestone.md)
+- `#05` [스프레드시트 통합 및 GAS 동적화](./interim_reports/05_spreadsheet_integration_update.md)
+- `#06` [프론트엔드 기반 정렬 기능 추가](./interim_reports/06_spreadsheet_frontend_sort.md)
 
 ---
 **Designed with Modern Aesthetics & Scientific Rigor**  
 © 2026 ClassSeat Pro Dev Team.
+Github: [magicarrayseat](https://github.com/roughkyo/magicarrayseat)
