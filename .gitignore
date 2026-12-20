@@ -1,38 +1,16 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
+node_modules/
+dist/
 .env
-.env.local
-.env.*.local
-.DS_Store
-
-# Local data and saves
+.env.*
 save/
-visualizations/
+primary_data/
+secondary_data/
 intermediate_results/
-primary_data/*.csv
-primary_data/*.xlsx
-secondary_data/*.csv
-secondary_data/*.xlsx
+visualizations/
+scripts/
+
+# 선생님 PC에서 생기는 파일(학생 정보 포함) - 올리지 않음
+자리배치_기록.xlsx
+app/backup/*.xlsx
+app/.session.json
+~$*
